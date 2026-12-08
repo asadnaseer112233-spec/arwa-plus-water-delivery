@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 720" fill="none">
+  <defs>
+    <linearGradient id="blob" x1="110" y1="80" x2="720" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDF8FF"/>
+      <stop offset=".6" stop-color="#BCEFFA"/>
+      <stop offset="1" stop-color="#77D6EC"/>
+    </linearGradient>
+    <linearGradient id="bigCan" x1="380" y1="230" x2="570" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B7EEFA"/>
+      <stop offset=".55" stop-color="#4CC2E2"/>
+      <stop offset="1" stop-color="#087DA8"/>
+    </linearGradient>
+    <linearGradient id="smallCan" x1="200" y1="380" x2="330" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9FBFF"/>
+      <stop offset="1" stop-color="#73D3E9"/>
+    </linearGradient>
+    <linearGradient id="label" x1="370" y1="400" x2="570" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDF8FF"/>
+    </linearGradient>
+    <linearGradient id="dropGrad" x1="610" y1="170" x2="680" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#8CE4F6"/>
+    </linearGradient>
+    <filter id="blur" x="-50" y="-50" width="920" height="820" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="shadow" x="150" y="600" width="550" height="120" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <path d="M127 243C143 131 244 62 372 76C471 87 538 42 624 81C724 127 758 258 718 357C678 456 706 556 609 624C514 690 385 653 286 637C187 621 94 537 92 430C90 361 116 317 127 243Z" fill="url(#blob)" fill-opacity=".65"/>
+  <circle cx="185" cy="183" r="58" fill="#FFFFFF" fill-opacity=".45"/>
+  <circle cx="674" cy="502" r="34" fill="#FFFFFF" fill-opacity=".5"/>
+  <circle cx="146" cy="508" r="16" fill="#FFFFFF" fill-opacity=".55"/>
+  <ellipse cx="420" cy="640" rx="240" ry="34" fill="#083B66" fill-opacity=".14" filter="url(#shadow)"/>
+
+  <!-- 19L can -->
+  <path d="M362 289H558V589C558 618 534 642 505 642H415C386 642 362 618 362 589V289Z" fill="url(#bigCan)"/>
+  <path d="M387 305H426V610C404 602 387 583 387 560V305Z" fill="#FFFFFF" fill-opacity=".28"/>
+  <path d="M430 248H490V285H430V248Z" fill="#DDF8FF"/>
+  <path d="M420 222H500C507 222 512 227 512 234V250H408V234C408 227 413 222 420 222Z" fill="#E9FBFF"/>
+  <path d="M558 344C587 344 603 365 603 390V476C603 500 587 517 558 517V344Z" fill="#0B4F87"/>
+  <path d="M558 366C576 366 584 380 584 396V470C584 486 576 497 558 497V366Z" fill="#6FCEE6"/>
+  <rect x="356" y="422" width="210" height="118" rx="16" fill="url(#label)"/>
+  <path d="M356 494C388 478 417 506 448 490C477 476 501 486 566 468V524C566 533 558 540 549 540H373C364 540 356 532 356 523V494Z" fill="#DDF8FF"/>
+  <text x="461" y="455" text-anchor="middle" fill="#0B4F87" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800">ARWA PLUS</text>
+  <text x="461" y="484" text-anchor="middle" fill="#00A6C8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2">19 LITRE</text>
+  <text x="461" y="513" text-anchor="middle" fill="#083B66" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">DRINKING WATER</text>
+  <path d="M397 336C418 327 445 342 470 333" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-opacity=".55"/>
+
+  <!-- 5L can -->
+  <path d="M212 422H330V588C330 606 316 620 298 620H244C226 620 212 606 212 588V422Z" fill="url(#smallCan)"/>
+  <path d="M227 434H251V594C238 590 227 578 227 566V434Z" fill="#FFFFFF" fill-opacity=".55"/>
+  <path d="M258 395H288V422H258V395Z" fill="#FFFFFF"/>
+  <path d="M250 379H296C301 379 305 383 305 388V397H241V388C241 383 245 379 250 379Z" fill="#E9FBFF"/>
+  <rect x="208" y="500" width="126" height="78" rx="12" fill="#0B4F87"/>
+  <path d="M208 548C228 537 244 556 264 547C284 538 300 542 334 531V566C334 573 329 578 322 578H220C213 578 208 573 208 566V548Z" fill="#00A6C8" fill-opacity=".45"/>
+  <text x="271" y="529" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800">ARWA</text>
+  <text x="271" y="547" text-anchor="middle" fill="#8DEBFF" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2">5 LITRE</text>
+  <path d="M330 466C347 466 355 479 355 494V550C355 565 347 575 330 575V466Z" fill="#8FE2F5"/>
+  <path d="M330 480C340 480 345 489 345 498V545C345 554 340 560 330 560V480Z" fill="#FFFFFF" fill-opacity=".55"/>
+
+  <!-- Splashes and drops -->
+  <path d="M565 594C598 570 621 574 635 595C650 618 636 638 614 641C592 644 573 625 565 594Z" fill="#FFFFFF" fill-opacity=".55"/>
+  <path d="M190 344C211 329 230 334 238 349C247 366 236 381 220 383C204 385 193 370 190 344Z" fill="#FFFFFF" fill-opacity=".6"/>
+  <path d="M638 177C638 177 664 209 664 230C664 247 652 259 638 259C624 259 612 247 612 230C612 209 638 177 638 177Z" fill="url(#dropGrad)"/>
+  <path d="M628 218C633 214 639 218 643 216" stroke="#0B4F87" stroke-width="2.5" stroke-linecap="round" stroke-opacity=".35"/>
+  <circle cx="700" cy="319" r="10" fill="#FFFFFF" fill-opacity=".7"/>
+  <circle cx="160" cy="402" r="7" fill="#0B4F87" fill-opacity=".15"/>
+  <circle cx="598" cy="275" r="6" fill="#FFFFFF" fill-opacity=".8"/>
+
+  <!-- Floating quality card -->
+  <g filter="url(#shadow)">
+    <rect x="72" y="162" width="228" height="84" rx="20" fill="#FFFFFF"/>
+    <circle cx="116" cy="204" r="24" fill="#E5F8FE"/>
+    <path d="M110 204L115 209L123 198" stroke="#00A6C8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="154" y="198" fill="#0B4F87" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">Safe &amp; Clean</text>
+    <text x="154" y="220" fill="#5C7A8D" font-family="Arial, Helvetica, sans-serif" font-size="12">Quality checked water</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="590" y="560" width="176" height="72" rx="18" fill="#0B4F87"/>
+    <text x="630" y="588" fill="#8DEBFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1">DELIVERY</text>
+    <text x="630" y="611" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800">At your door</text>
+    <path d="M614 596L632 584L650 596V618H614V596Z" fill="#00A6C8"/>
+  </g>
+</svg>

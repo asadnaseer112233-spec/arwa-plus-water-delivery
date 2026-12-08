@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" fill="none">
+  <defs>
+    <linearGradient id="bgA" x1="60" y1="60" x2="700" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF9FE"/>
+      <stop offset="1" stop-color="#BEEFFA"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="300" y1="130" x2="500" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B4F87"/>
+      <stop offset="1" stop-color="#00A6C8"/>
+    </linearGradient>
+    <linearGradient id="drop2" x1="340" y1="190" x2="430" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C9F5FF"/>
+    </linearGradient>
+    <filter id="shA" x="0" y="0" width="760" height="620" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <path d="M75 197C114 82 247 58 356 91C465 124 566 70 654 142C742 214 713 361 656 449C599 537 486 560 371 550C256 540 118 504 71 400C24 296 36 312 75 197Z" fill="url(#bgA)"/>
+  <circle cx="663" cy="159" r="34" fill="#FFFFFF" fill-opacity=".55"/>
+  <circle cx="114" cy="467" r="20" fill="#FFFFFF" fill-opacity=".6"/>
+  <circle cx="598" cy="503" r="10" fill="#0B4F87" fill-opacity=".12"/>
+  <ellipse cx="380" cy="514" rx="200" ry="28" fill="#083B66" fill-opacity=".12" filter="url(#shA)"/>
+  <path d="M380 108L518 154V320C518 419 456 474 380 504C304 474 242 419 242 320V154L380 108Z" fill="url(#shield)"/>
+  <path d="M380 131L495 170V319C495 401 445 449 380 476C315 449 265 401 265 319V170L380 131Z" fill="#0A456F" fill-opacity=".55"/>
+  <path d="M380 184C380 184 327 246 327 288C327 319 351 340 380 340C409 340 433 319 433 288C433 246 380 184 380 184Z" fill="url(#drop2)"/>
+  <path d="M341 288C355 278 370 292 389 285C405 279 414 282 418 286C413 312 399 325 380 325C362 325 348 313 341 288Z" fill="#00A6C8" fill-opacity=".18"/>
+  <path d="M347 298C360 291 371 300 383 296C393 293 400 295 404 298" stroke="#0B4F87" stroke-width="3" stroke-linecap="round" stroke-opacity=".45"/>
+  <path d="M352 378L372 398L412 354" stroke="#7DE7C4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="87" y="308" width="170" height="66" rx="16" fill="#FFFFFF"/>
+  <circle cx="120" cy="341" r="18" fill="#E5F8FE"/>
+  <path d="M112 341H128M120 333V349" stroke="#00A6C8" stroke-width="3" stroke-linecap="round"/>
+  <text x="148" y="337" fill="#0B4F87" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800">Pure Water</text>
+  <text x="148" y="355" fill="#6B8495" font-family="Arial, Helvetica, sans-serif" font-size="10">Every can, checked</text>
+  <rect x="520" y="383" width="166" height="66" rx="16" fill="#FFFFFF"/>
+  <circle cx="552" cy="416" r="18" fill="#E5F8FE"/>
+  <path d="M545 416L550 421L560 409" stroke="#16A179" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="580" y="412" fill="#0B4F87" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800">On Time</text>
+  <text x="580" y="430" fill="#6B8495" font-family="Arial, Helvetica, sans-serif" font-size="10">Doorstep delivery</text>
+  <path d="M129 193C129 193 151 220 151 239C151 254 141 264 129 264C117 264 107 254 107 239C107 220 129 193 129 193Z" fill="#FFFFFF" fill-opacity=".8"/>
+  <path d="M649 273C649 273 671 300 671 319C671 334 661 344 649 344C637 344 627 334 627 319C627 300 649 273 649 273Z" fill="#FFFFFF" fill-opacity=".75"/>
+</svg>

@@ -1,0 +1,40 @@
+# Local secrets and environment files
+.env*
+!.env.example
+
+# Local runtime data
+/storage/logs/*
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/app/private/*
+/storage/app/public/*
+/public/storage
+
+# Local databases, exports and backups
+/database/*.sqlite
+/database/*.sqlite-*
+/database/*.sql
+*.bak
+**/backups/**
+
+# Dependencies and generated assets
+/vendor
+/node_modules
+/public/build
+/public/hot
+/.phpunit.result.cache
+.phpunit.result.cache
+
+# Local archives and logs
+*.zip
+*.rar
+*.7z
+*.log
+
+# Local editor and OS files
+/.idea
+/.vscode
+/.fleet
+.DS_Store
+Thumbs.db
